@@ -6,7 +6,7 @@ For people who use Σscribe on a Kobo. Developer documentation is in [../dev/REA
 
 | Page | What it covers |
 |---|---|
-| [getting-started.md](Getting-started) | A tour: opening the app, the title-bar buttons, files, preview, settings, quitting |
+| [getting-started.md](Getting-started) | A tour: opening the app, the title-bar buttons, files, links and link autocomplete, preview, settings, quitting |
 | [journal.md](Journal) | The journal: the Calendar pane, a note for each day, template, folder layout, UTC offset |
 | [search.md](Search) | Find in a note, or search all notes: the results list, the 500-match cap, opening a result |
 | [handwriting.md](Handwriting-the-Write-panel) | The Write panel: modes, the key block, the guide line, word mode, training, gestures |
