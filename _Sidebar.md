@@ -4,6 +4,8 @@
 
 - [Home](Home)
 - [Getting started](Getting-started)
+- [Journal](Journal)
+- [Search](Search)
 - [Handwriting (the Write panel)](Handwriting-the-Write-panel)
 - [Install, update and uninstall](Install-update-and-uninstall)
 - [USB keyboard and mouse](USB-keyboard-and-mouse)
