@@ -2,18 +2,11 @@
 
 # USB keyboard and mouse
 
-Design, how it works, what is unverified on the device and the comparison with KOReader are in [../dev/usb-keyboard-design.md](https://github.com/armandomartires/sigma-scribe/blob/main/docs/dev/usb-keyboard-design.md).
+Attach a USB keyboard or mouse to the Kobo, and copy notes off over USB.
 
-## Hardware
-- Kobo Forma micro-USB port + OTG adapter + **powered** USB hub (or an OTG Y-cable with external power). The Forma does not supply VBUS.
-- **Known to work:** a regular wired USB keyboard on the Forma's micro-USB port.
-- Other keyboards, wireless receivers and touchpads may work but have not been checked on the device. How the keyboard is detected and what is still unverified are in the [design page](https://github.com/armandomartires/sigma-scribe/blob/main/docs/dev/usb-keyboard-design.md#unverified-on-the-device).
+## Articles
 
-## Export
-Notes are plain `.md` files in `/mnt/onboard/sigma-scribe/notes` (shown as `sigma-scribe/notes` on the computer). Leave the app, connect over USB, tap Connect, copy the folder. To keep notes in step with other computers without cables, see [sync.md](Sync-Syncthing-on-the-Kobo).
-
-## Mouse and touchpad (v0.8.1)
-
-- Click = tap at the press point; drag from the note selects (anchor at press); double-click (≤ 400 ms, ≤ 8 px) selects the word; right/middle click and long-press: nothing new.
-- Wheel: note 3 rows per notch (the caret follows, so the view scrolls); preview, Files, Graph, Help: one page per wheel event; Options: nothing.
-- The pointer moves at a fixed speed, with no acceleration.
+- [Connect](Connect): Connect a USB keyboard through a powered hub and turn the USB keyboard on.
+- [Mouse and touchpad](Mouse-and-touchpad): Use a mouse or touchpad to tap, select and scroll.
+- [Shortcuts](Shortcuts): Keys you can press on a USB keyboard to edit, move and find.
+- [Export](Export): Copy your notes from the Kobo to a computer over USB.

@@ -3,18 +3,95 @@
 **User guide**
 
 - [Home](Home)
-- [Getting started](Getting-started)
-- [Journal](Journal)
-- [Search](Search)
-- [Handwriting (the Write panel)](Handwriting-the-Write-panel)
-- [Install, update and uninstall](Install-update-and-uninstall)
-- [USB keyboard and mouse](USB-keyboard-and-mouse)
-- [Wi-Fi (the title-bar button)](Wi-Fi-the-title-bar-button)
-- [Sync (Syncthing on the Kobo)](Sync-Syncthing-on-the-Kobo)
-- [Logging](Logging)
+- [Help centre (with search)](https://armandomartires.github.io/sigma-scribe/help/)
+
+**[Set up Σscribe](Set-up-Σscribe)**
+
+- [Install](Install)
+- [Update](Update)
+- [Uninstall](Uninstall)
+- [First start](First-start)
+- [Get your notes off the Kobo](Get-your-notes-off-the-Kobo)
+
+**[Find your way around](Find-your-way-around)**
+
+- [The title bar](The-title-bar)
+- [The drawer and its panes](The-drawer-and-its-panes)
+- [Files and folders](Files-and-folders)
+- [Settings overview](Settings-overview)
+- [Quit and restart](Quit-and-restart)
+
+**[Write and edit](Write-and-edit)**
+
+- [The editor and caret](The-editor-and-caret)
+- [Preview](Preview)
+- [Select, copy and paste](Select-copy-and-paste)
+- [Undo and redo](Undo-and-redo)
+- [Line mode and page layout](Line-mode-and-page-layout)
+- [Night and light](Night-and-light)
+
+**[Links and the Graph](Links-and-the-Graph)**
+
+- [Wiki links](Wiki-links)
+- [Link autocomplete](Link-autocomplete)
+- [Backlinks](Backlinks)
+- [The Graph](The-Graph)
+
+**[Find, search and replace](Find-search-and-replace)**
+
+- [Find in a note](Find-in-a-note)
+- [Search all notes](Search-all-notes)
+- [Replace in all notes](Replace-in-all-notes)
+- [Undo a replace](Undo-a-replace)
+
+**[Journal](Journal)**
+
+- [Today's note](Todays-note)
+- [The Calendar](The-Calendar)
+- [Template](Template)
+- [Folder layout and UTC offset](Folder-layout-and-UTC-offset)
+
+**[Handwriting](Handwriting)**
+
+- [The Write panel](The-Write-panel)
+- [Modes and word mode](Modes-and-word-mode)
+- [Training](Training)
+- [Gestures](Gestures)
+
+**[Keyboards and languages](Keyboards-and-languages)**
+
+- [On-screen keyboards and layouts](On-screen-keyboards-and-layouts)
 - [Japanese input](Japanese-input)
 - [Chinese input](Chinese-input)
-- [Script font packs](Script-font-packs)
-- [Plugins](Plugins)
+- [App language](App-language)
+- [Right-to-left text](Right-to-left-text)
+- [Font packs](Font-packs)
+
+**[USB keyboard and mouse](USB-keyboard-and-mouse)**
+
+- [Connect](Connect)
+- [Mouse and touchpad](Mouse-and-touchpad)
+- [Shortcuts](Shortcuts)
+- [Export](Export)
+
+**[Wi-Fi and sync](Wi-Fi-and-sync)**
+
+- [Join a network](Join-a-network)
+- [Sync with Syncthing](Sync-with-Syncthing)
+- [Conflicts](Conflicts)
+- [Sync status](Sync-status)
+
+**[Plugins](Plugins)**
+
+- [Switch plugins on and off](Switch-plugins-on-and-off)
+- [Plugin settings](Plugin-settings)
+- [Install and remove plugins](Install-and-remove-plugins)
+
+**[Troubleshooting](Troubleshooting)**
+
+- [Common problems](Common-problems)
+- [The log file](The-log-file)
+- [Experimental features](Experimental-features)
+- [Report a bug](Report-a-bug)
 
 [Source](https://github.com/armandomartires/sigma-scribe) · [Project page](https://armandomartires.github.io/sigma-scribe/)

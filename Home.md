@@ -2,20 +2,121 @@
 
 # Σscribe user guide
 
-For people who use Σscribe on a Kobo. Developer documentation is in [../dev/README.md](https://github.com/armandomartires/sigma-scribe/blob/main/docs/dev/README.md); the app itself is described in the [README](https://github.com/armandomartires/sigma-scribe/blob/main/README.md).
+Also available as a [help centre with search](https://armandomartires.github.io/sigma-scribe/help/).
 
-| Page | What it covers |
-|---|---|
-| [getting-started.md](Getting-started) | A tour: opening the app, the title-bar buttons, files, links and link autocomplete, preview, settings, quitting |
-| [journal.md](Journal) | The journal: the Calendar pane, a note for each day, template, folder layout, UTC offset |
-| [search.md](Search) | Find in a note, or search all notes: the results list, the 500-match cap, opening a result |
-| [handwriting.md](Handwriting-the-Write-panel) | The Write panel: modes, the key block, the guide line, word mode, training, gestures |
-| [install.md](Install-update-and-uninstall) | Install, update, uninstall, getting notes off |
-| [usb-keyboard.md](USB-keyboard-and-mouse) | USB keyboard and mouse: hardware, use, export |
-| [wifi.md](Wi-Fi-the-title-bar-button) | The Wi-Fi button: joining networks, passwords, limits |
-| [sync.md](Sync-Syncthing-on-the-Kobo) | Syncing notes with Syncthing: pairing, conflicts, status |
-| [logging.md](Logging) | The log file and its levels |
-| [japanese.md](Japanese-input) | Typing Japanese |
-| [chinese.md](Chinese-input) | Typing Chinese (pinyin) |
-| [font-packs.md](Script-font-packs) | The font pack for Korean, Japanese and Chinese: what it is and where it goes |
-| [plugins.md](Plugins) | Switching plugins on and off, their settings, installing and removing from the repository |
+For people who use Σscribe on a Kobo. See also the [README](https://github.com/armandomartires/sigma-scribe/blob/main/README.md) and the [developer documentation](https://github.com/armandomartires/sigma-scribe/blob/main/docs/dev/README.md).
+
+The guide is a help centre: twelve sections, each with short articles, one task per article. Start with the section that matches what you want to do.
+
+## 1. [Set up Σscribe](Set-up-Σscribe)
+
+Install Σscribe on the Kobo, keep it up to date, remove it, and get your notes off the device.
+
+- [Install](Install): Install Σscribe on a Kobo Forma from the GitHub release, with NickelMenu.
+- [Update](Update): Update Σscribe by unpacking a newer package over the old one.
+- [Uninstall](Uninstall): Remove Σscribe from the Kobo, and find out what stays behind.
+- [First start](First-start): Open Σscribe for the first time and see what the first start sets up.
+- [Get your notes off the Kobo](Get-your-notes-off-the-Kobo): Copy your notes from the Kobo to a computer.
+
+## 2. [Find your way around](Find-your-way-around)
+
+A short tour of Σscribe on the Kobo, covering the title bar, the drawer, your files, Settings and quitting.
+
+- [The title bar](The-title-bar): Use the buttons in the title bar to move around the app.
+- [The drawer and its panes](The-drawer-and-its-panes): Open the drawer and tick the panes you want beside the note.
+- [Files and folders](Files-and-folders): Find, make, rename, move and delete notes and folders.
+- [Settings overview](Settings-overview): Find the Settings categories and what each one holds.
+- [Quit and restart](Quit-and-restart): Leave Σscribe safely and return to the Kobo normal reader.
+
+## 3. [Write and edit](Write-and-edit)
+
+Type into a note and check how it reads.
+
+- [The editor and caret](The-editor-and-caret): Type in a note with the keyboard, and see when it is saved.
+- [Preview](Preview): Switch between Write and Preview to read a note as it looks.
+- [Select, copy and paste](Select-copy-and-paste): Select text with a touch, a mouse or the keyboard, then cut, copy and paste it.
+- [Undo and redo](Undo-and-redo): Take back the last change to a note, and put it back again.
+- [Line mode and page layout](Line-mode-and-page-layout): Set how wide the text runs with Line mode, and tune size, leading and margin.
+- [Night and light](Night-and-light): Turn on Dark mode, set the keyboard tone, and change the front light and warmth.
+
+## 4. [Links and the Graph](Links-and-the-Graph)
+
+Link notes to each other with wiki links, complete a link from a list, and see the links on the Graph.
+
+- [Wiki links](Wiki-links): Link to another note with double square brackets.
+- [Link autocomplete](Link-autocomplete): Pick a note name, or one of its headings, from the bar while you type a link.
+- [Backlinks](Backlinks): See which other notes link to the note you are reading.
+- [The Graph](The-Graph): Open the Graph to see your notes and the links between them.
+
+## 5. [Find, search and replace](Find-search-and-replace)
+
+Find text in the open note, search all your notes, and replace across them.
+
+- [Find in a note](Find-in-a-note): Find text in the note you have open, and step through the matches.
+- [Search all notes](Search-all-notes): Search every note at once and open a result.
+- [Replace in all notes](Replace-in-all-notes): Replace a word or phrase in every note at once, after checking each change.
+- [Undo a replace](Undo-a-replace): Put your notes back as they were before a replace across notes.
+
+## 6. [Journal](Journal)
+
+The journal keeps one note a day, opened from the Calendar pane and filed in folders you choose.
+
+- [Today's note](Todays-note): Open or make today's journal note.
+- [The Calendar](The-Calendar): Use the Calendar pane to move between days, months and years.
+- [Template](Template): Start every new day note from your own template.
+- [Folder layout and UTC offset](Folder-layout-and-UTC-offset): Choose how journal notes are filed into folders, and set the UTC offset.
+
+## 7. [Handwriting](Handwriting)
+
+Write with a finger or stylus and let Σscribe read it into the note, and train it on your own writing.
+
+- [The Write panel](The-Write-panel): Open the Write panel and learn where its keys and writing area are.
+- [Modes and word mode](Modes-and-word-mode): Choose between free writing, letter boxes and sketch, and turn on word mode.
+- [Training](Training): Teach the recogniser your handwriting with the Train key.
+- [Gestures](Gestures): Scratch out, flick left or flick right to edit while you write.
+
+## 8. [Keyboards and languages](Keyboards-and-languages)
+
+Type with the on-screen keyboard or a USB keyboard, and use the matching layout for Japanese, Chinese and other scripts.
+
+- [On-screen keyboards and layouts](On-screen-keyboards-and-layouts): Show or hide the on-screen keyboard, and find the layouts for other scripts.
+- [Japanese input](Japanese-input): Type Japanese with the romaji layout.
+- [Chinese input](Chinese-input): Type Chinese with the pinyin layouts.
+- [App language](App-language): Choose the language of Σscribe's buttons and menus.
+- [Right-to-left text](Right-to-left-text): Type Arabic, Persian, Urdu or Hebrew and see how the editor handles it.
+- [Font packs](Font-packs): Install the optional font pack that shows Korean, Japanese and Chinese characters.
+
+## 9. [USB keyboard and mouse](USB-keyboard-and-mouse)
+
+Attach a USB keyboard or mouse to the Kobo, and copy notes off over USB.
+
+- [Connect](Connect): Connect a USB keyboard through a powered hub and turn the USB keyboard on.
+- [Mouse and touchpad](Mouse-and-touchpad): Use a mouse or touchpad to tap, select and scroll.
+- [Shortcuts](Shortcuts): Keys you can press on a USB keyboard to edit, move and find.
+- [Export](Export): Copy your notes from the Kobo to a computer over USB.
+
+## 10. [Wi-Fi and sync](Wi-Fi-and-sync)
+
+Join a Wi-Fi network from the title bar and keep your notes in step with other devices using Syncthing.
+
+- [Join a network](Join-a-network): Turn Wi-Fi on, join a network and enter its password.
+- [Sync with Syncthing](Sync-with-Syncthing): Pair the Kobo with a computer or phone and share the notes folder.
+- [Conflicts](Conflicts): Find and handle conflict files, and see how deletes spread.
+- [Sync status](Sync-status): Read the status rows on the Sync page.
+
+## 11. [Plugins](Plugins)
+
+Plugins add panes and screens to Σscribe, and you can switch them on and off, change their settings, and install or remove them.
+
+- [Switch plugins on and off](Switch-plugins-on-and-off): Switch a plugin on or off and see what changes.
+- [Plugin settings](Plugin-settings): Change a plugin's own settings.
+- [Install and remove plugins](Install-and-remove-plugins): Install a plugin from the repository, or remove one you no longer want.
+
+## 12. [Troubleshooting](Troubleshooting)
+
+Turn on the log file and read its lines, and find out which features are still experimental.
+
+- [Common problems](Common-problems): Fixes for the problems people meet most often.
+- [The log file](The-log-file): Turn on the log file, pick its level and read its lines.
+- [Experimental features](Experimental-features): Turn on experimental features and see which features they include.
+- [Report a bug](Report-a-bug): Tell us what went wrong, with the details that let us find it.

@@ -11,6 +11,6 @@ Settings → Keyboard & input → Layout → **Japanese (romaji)**. This layout 
 - A digit ends the composition and is typed as it is.
 
 ## Fonts
-Kanji and kana come from the CJK font pack (`fonts/cjk.ttf`, see font-packs.md). Without it they draw as empty boxes.
+Kanji and kana come from the CJK font pack (`fonts/cjk.ttf`, see [font-packs.md](Font-packs)). Without it they draw as empty boxes.
 
 How conversion works and the dictionaries are in [../dev/japanese-internals.md](https://github.com/armandomartires/sigma-scribe/blob/main/docs/dev/japanese-internals.md).
